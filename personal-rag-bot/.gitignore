@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/chroma/
+!data/chroma/.gitkeep
+.pytest_cache/

@@ -1,0 +1,12 @@
+# Sample identity block - edit with your real details.
+# This file is injected into EVERY prompt, unlike data/raw/ which is only
+# retrieved when it matches a query via similarity search.
+name: mohamed wael
+age: 21
+city: cairo, egypt
+occupation: Software Engineer
+core_facts:
+  - Prefers being called mido.
+  - Native language is English; conversational in German.
+  - Works primarily with Python and distributed systems.
+  - Has a cat named Pixel.
